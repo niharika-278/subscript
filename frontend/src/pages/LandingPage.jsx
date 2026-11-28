@@ -71,26 +71,17 @@ const MARQUEE_ITEMS = [
 export default function LandingPage() {
   return (
     <div className="landing">
-      <header className="landing-nav">
-        <Wordmark size="lg" />
-        <nav className="landing-links">
-          <a href="#features">Features</a>
-          <a href="#preview">Preview</a>
-          <a href="#how-it-works">How it works</a>
-        </nav>
-        <Link to="/dashboard" className="btn btn-primary btn-sm">Open dashboard</Link>
-      </header>
-
       {/* ---------------- Hero ---------------- */}
       <section className="hero">
         <div className="hero-bg" aria-hidden="true" />
         <div className="hero-scrim" aria-hidden="true" />
 
+        <div className="hero-brand">
+          <Wordmark size="lg" />
+        </div>
+
         <div className="hero-inner">
           <div className="hero-copy">
-            <span className="eyebrow">
-              <span className="eyebrow-dot" /> Personal subscription manager · built in Java
-            </span>
             <h1 className="hero-title">
               Every subscription.<br />
               <span className="hero-highlight">One clear picture<em>.</em></span>
@@ -256,15 +247,7 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* ---------------- Final CTA ---------------- */}
-      <section className="final-cta">
-        <div className="final-inner">
-          <h2>Ready for one clear picture?</h2>
-          <p>Your subscriptions are already costing you money. Knowing exactly how much is free.</p>
-          <Link to="/dashboard" className="btn btn-ink btn-lg">Explore Dashboard →</Link>
-        </div>
-      </section>
-
+      {/* ---------------- Footer ---------------- */}
       <footer className="landing-footer">
         <Wordmark size="sm" />
         <p>Every subscription. One clear picture.</p>

@@ -170,15 +170,6 @@ input, select, textarea {
 
 .btn-dark:hover:not(:disabled) { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--blue); }
 
-/* charcoal button with sand text — used on the electric-blue CTA band */
-.btn-ink {
-  background: var(--ink);
-  color: var(--sand);
-  box-shadow: 4px 4px 0 rgba(30, 30, 28, 0.35);
-}
-
-.btn-ink:hover:not(:disabled) { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 rgba(30, 30, 28, 0.45); }
-
 .btn-danger {
   background: var(--red);
   color: #fff;
